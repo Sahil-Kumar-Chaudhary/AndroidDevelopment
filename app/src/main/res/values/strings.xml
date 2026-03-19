@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Sahil</string>
+    <string name="click_here">Click here</string>
+    <string name="email">Email:</string>
+    <string name="spotify_title">Spotify</string>
+    <string name="spotify_subtitle">Enjoy Listening To Music</string>
+    <string name="signup_free">Sign up free</string>
+    <string name="continue_with_phone">Continue with phone number</string>
+    <string name="or_divider">---------------  or  ---------------</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="log_in_now">Log in now!</string>
+    <string name="spotify_icon_description">Spotify logo</string>
+    <string name="google_logo_description">Google logo</string>
+    <string name="apple_logo_description">Apple logo</string>
+    <string name="title_activity_loginpage">loginpage</string>
+    <string name="title_activity_calculator">calculator</string>
+    <string name="title_activity_checkboxs">checkboxs</string>
+    <string name="title_activity_changeimageonclick">changeimageonclick</string>
+    <string name="title_activity_netflix">netflix</string>
+    <string name="title_activity_firstscreen">firstscreen</string>
+    <string name="title_activity_secondscreen">Secondscreen</string>
+    <string name="title_activity_dashbrd">Dashbrd</string>
+    <string name="title_activity_class">classActivity</string>
+    <string name="title_activity_nav">Nav</string>
+    <string name="title_activity_navcontroller">navcontroller</string>
+    <string name="title_activity_bottomnav">Bottomnav</string>
+    <string name="title_activity_navvconn">navvconn</string>
+    <string name="title_activity_permmissionn">permmissionn</string>
+    <string name="title_activity_bckfthemes">bckfthemes</string>
+    <string name="title_activity_listexample">Listexample</string>
+    <string name="title_activity_main11">MainActivity11</string>
+    <string name="title_activity_spinnerexample">spinnerexample</string>
+    <string name="title_activity_progesslevel">progesslevel</string>
+</resources>
